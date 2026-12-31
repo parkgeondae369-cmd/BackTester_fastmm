@@ -27,3 +27,6 @@ open_source : https://github.com/ziyangliu-666/FastMM
 <br> 21. de-risk situation : max ioc order qty.
 <br> 22. Interval between de-risk orders: 1s.
 <br> 23. max IOC slippage tolerance in bps of de-risk  : 10bps.
+
+
+**The order is: fix risk → fair value (fair) → spread (edge) → execution/cancel (threshold, tolerance) → additional features (carry) → narrow cross-validation.**
