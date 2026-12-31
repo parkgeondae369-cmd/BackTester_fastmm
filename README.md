@@ -2,6 +2,12 @@
 <br>open_source : https://github.com/ziyangliu-666/FastMM
 <br>Thank you for making this project open source :)
 
+
+Optimal Adaptive Market Making: A Theoretical Framework
+for High-Yield Liquidity Provision in
+Perpetual Futures Markets
+
+
 <br>1. 다운받아서 sh, 백테스터 , fastmm 폴더에 넣고 >>> 우분투에 폴더경로/ install.sh
 <br>1.5. 전략 등록 후 스윕(이건 나중에) 
 <br>2. quoting venue  , hedging venue 등록, 거래소도 sweep 기능 부여 - sweep 버튼 누르면 등록할 수 있게
