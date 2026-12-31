@@ -10,8 +10,8 @@
 <br><img width="250"  alt="image" src="https://github.com/user-attachments/assets/89fe4820-8379-4c6d-af53-8092a4fbbac6" />
 
 <br>5. 패러미터 목록 띄우기(스윕)
-<br>6. 결과 분석 1. pnl , 수수료, 로그 >> chatgpt 연결후 분석할 수 있게 연결
+<br>6. 결과 분석 패러미터 변경시 어떻게 달라지는 지 확인 
 <br>7. 결과 기록 : github연동.
-<br>8. fix: 로그 분석 후 문제점 발견 후 지연, 문제 측정.
+
 
 <br> **필요시 추가할 것 : ai - xmm전략서칭 및 거래소 패러미터 스윕 /   
